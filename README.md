@@ -8,6 +8,7 @@ The "Recipes" project is an HTML based website that serves the user with three f
 
 The codebase contains the following files and directories:
 
+```text
 ├── images
 │   ├── burger.jpg
 │   ├── idli.jpg
@@ -18,7 +19,7 @@ The codebase contains the following files and directories:
     ├── burger.html
     ├── idli.html
     └── sambar.html
-
+```
 The homepage (`index.html`) has three hyperlinks
  - Chicken Burger
  - Idli
